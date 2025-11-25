@@ -1,0 +1,195 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff8f5;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #fcd5ce;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #ffe4e1;
+    padding: 50px 20px;
+    text-align: center;
+    border-bottom: 2px solid #fcd5ce;
+}
+
+.hero h2 {
+    font-size: 2em;
+    margin-bottom: 15px;
+    color: #d95d39;
+}
+
+.hero p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.hero button {
+    background-color: #d95d39;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background-color: #b4472d;
+}
+
+/* Produk Section */
+.produk-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.produk-section h2 {
+    margin-bottom: 30px;
+    color: #d95d39;
+    font-size: 1.8em;
+}
+
+.produk-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.produk-card {
+    background-color: #fff;
+    width: 220px;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.produk-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+
+.produk-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.produk-card h3 {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.produk-card p {
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.produk-card button {
+    background-color: #fcd5ce;
+    color: #d95d39;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.produk-card button:hover {
+    background-color: #d95d39;
+    color: #fff;
+}
+
+/* Keranjang */
+#cart-list {
+    list-style: none;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+#cart-list li {
+    background-color: #fff;
+    margin: 8px auto;
+    padding: 10px 15px;
+    border-radius: 15px;
+    width: 220px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+#cart-total {
+    font-weight: 700;
+    color: #d95d39;
+    font-size: 1.1em;
+}
+
+/* Footer */
+footer {
+    background-color: #fcd5ce;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+.kontak-section {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #fff3f0;
+}
+
+.kontak-section h2 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+    color: #d95d39;
+}
+
+.kontak-section p {
+    margin-bottom: 10px;
+    font-size: 1em;
+}
+
+.map-container {
+    margin-top: 20px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .map-container iframe {
+        height: 300px;
+    }
+}
+

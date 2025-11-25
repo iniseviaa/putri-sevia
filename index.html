@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Nyyo Skincare Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>NYYO SKINCARE STORE</h1>
+        <nav>
+            <a href="#produk">Produk</a>
+            <a href="#about">Tentang</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>✨ Kulit Sehat Berseri dengan Nyyo ✨</h2>
+        <p>Skincare premium untuk kulit glowing bebas kusam.</p>
+        <button onclick="alert('Selamat berbelanja di Nyyo!')">Belanja Sekarang</button>
+    </section>
+
+    <section id="produk" class="produk-section">
+        <h2>Katalog Produk Skincare</h2>
+
+        <div class="produk-container">
+
+            <div class="produk-card">
+                <img src="nyyo hydrating toner.jpg" alt="Hydrating Toner">
+                <h3>Nyyo Hydrating Toner</h3>
+                <p>Rp 89.000</p>
+                <button onclick="addToCart('Hydrating Toner', 89000)">Tambah ke Keranjang</button>
+            </div>
+
+            <div class="produk-card">
+                <img src="serum nyyo.jpg" alt="Brightening Serum">
+                <h3>Nyyo Brightening Serum</h3>
+                <p>Rp 120.000</p>
+                <button onclick="addToCart('Brightening Serum', 120000)">Tambah ke Keranjang</button>
+            </div>
+
+            <div class="produk-card">
+                <img src="moist nyyo.jpg" alt="Moisturizer">
+                <h3>Nyyo Moisturizer</h3>
+                <p>Rp 99.000</p>
+                <button onclick="addToCart('Moisturizer', 99000)">Tambah ke Keranjang</button>
+            </div>
+
+        </div>
+
+        <h2>🛒 Keranjang Belanja</h2>
+        <ul id="cart-list"></ul>
+        <p>Total: <span id="cart-total">0</span></p>
+    </section>
+
+    <footer>
+        <p>© 2025 Nyyo Skincare - Dibuat dengan ❤</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<section id="kontak" class="kontak-section">
+    <h2>📍 Lokasi Toko Nyyo</h2>
+    <p>Kunjungi toko kami di alamat berikut:</p>
+    <p>Jl. Skincare No.123, Jakarta</p>
+
+    <!-- Google Maps Embed -->
+    <div class="map-container">
+        <iframe 
+            src="https://maps.app.goo.gl/RMUzgvtdD7cncmAt6" 
+            width="100%" 
+            height="400" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+    </div>
+</section>
